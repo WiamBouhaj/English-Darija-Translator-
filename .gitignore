@@ -79,7 +79,7 @@ web_modules/
 out
 
 # Nuxt.js build / generate output
-.nuxt
+.nuxtlocal
 dist
 
 # Gatsby files
